@@ -1,5 +1,7 @@
 # AD Attack-Path Analyzer
 
+**BloodHound-style Active Directory attack-path analysis in pure Python — shortest path to Domain Admins, Kerberoastable and AS-REP-roastable accounts, dangerous ACLs.**
+
 A BloodHound-style Active Directory attack-path analyzer in pure Python
 (standard library only, fully offline). It reads an AD graph from a local
 JSON file and shows how ordinary accounts can reach **Domain Admins**
@@ -162,6 +164,14 @@ python3 -m unittest discover -v
 roastable detection (including disabled-account exclusion), dangerous
 ACL filtering, summary counts, JSON output, and CLI error handling.
 CI (`.github/workflows/ci.yml`) runs the suite on Python 3.12.
+
+## Who is this for
+
+AD auditors and red teamers who want attack-path answers from a graph snapshot without standing up a full BloodHound stack.
+
+**Keywords:** Active Directory attack path, BloodHound alternative, Kerberoasting, AS-REP roasting, dangerous ACL, Domain Admin path, AD privilege escalation.
+
+Built by Priyanshu Kumar Thakur — https://gravion-ux.github.io/portfolio/
 
 ## License
 
